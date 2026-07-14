@@ -1,0 +1,22 @@
+[
+  {"id":"T001","customerId":"C001","type":"credit","amount":50000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":125430.50,"status":"success","ref":"TXN20260701001"},
+  {"id":"T002","customerId":"C001","type":"debit","amount":22500,"description":"EMI - Home Loan HDFC","category":"emi","date":"2026-07-01","balance":102930.50,"status":"success","ref":"TXN20260701002"},
+  {"id":"T003","customerId":"C001","type":"debit","amount":3500,"description":"Electricity Bill - TNEB","category":"bill","date":"2026-07-02","balance":99430.50,"status":"success","ref":"TXN20260702001"},
+  {"id":"T004","customerId":"C001","type":"debit","amount":1200,"description":"Amazon Shopping","category":"shopping","date":"2026-07-03","balance":98230.50,"status":"success","ref":"TXN20260703001"},
+  {"id":"T005","customerId":"C001","type":"debit","amount":800,"description":"Swiggy Food Order","category":"food","date":"2026-07-04","balance":97430.50,"status":"success","ref":"TXN20260704001"},
+  {"id":"T006","customerId":"C001","type":"credit","amount":5000,"description":"UPI Transfer Received","category":"transfer","date":"2026-07-05","balance":102430.50,"status":"success","ref":"TXN20260705001"},
+  {"id":"T007","customerId":"C001","type":"debit","amount":15600,"description":"EMI - Car Loan SBI","category":"emi","date":"2026-07-05","balance":86830.50,"status":"success","ref":"TXN20260705002"},
+  {"id":"T008","customerId":"C001","type":"debit","amount":2500,"description":"Petrol - Indian Oil","category":"fuel","date":"2026-07-06","balance":84330.50,"status":"success","ref":"TXN20260706001"},
+  {"id":"T009","customerId":"C002","type":"credit","amount":45000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":67890.00,"status":"success","ref":"TXN20260701003"},
+  {"id":"T010","customerId":"C002","type":"debit","amount":9200,"description":"EMI - Personal Loan ICICI","category":"emi","date":"2026-07-10","balance":58690.00,"status":"pending","ref":"TXN20260710001"},
+  {"id":"T011","customerId":"C003","type":"credit","amount":120000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":284500.75,"status":"success","ref":"TXN20260701004"},
+  {"id":"T012","customerId":"C003","type":"debit","amount":38000,"description":"EMI - Home Loan Axis","category":"emi","date":"2026-07-03","balance":246500.75,"status":"success","ref":"TXN20260703002"},
+  {"id":"T013","customerId":"C003","type":"debit","amount":21000,"description":"EMI - Car Loan Kotak","category":"emi","date":"2026-07-07","balance":225500.75,"status":"success","ref":"TXN20260707001"},
+  {"id":"T014","customerId":"C003","type":"debit","amount":8500,"description":"International Travel","category":"travel","date":"2026-07-08","balance":217000.75,"status":"success","ref":"TXN20260708001"},
+  {"id":"T015","customerId":"C004","type":"credit","amount":28000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":12345.25,"status":"success","ref":"TXN20260701005"},
+  {"id":"T016","customerId":"C005","type":"credit","amount":85000,"description":"Business Revenue","category":"income","date":"2026-07-01","balance":198650.00,"status":"success","ref":"TXN20260701006"},
+  {"id":"T017","customerId":"C005","type":"debit","amount":27000,"description":"EMI - Home Loan PNB","category":"emi","date":"2026-07-20","balance":171650.00,"status":"pending","ref":"TXN20260720001"},
+  {"id":"T018","customerId":"C006","type":"credit","amount":55000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":89200.50,"status":"success","ref":"TXN20260701007"},
+  {"id":"T019","customerId":"C007","type":"credit","amount":42000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":45678.00,"status":"success","ref":"TXN20260701008"},
+  {"id":"T020","customerId":"C008","type":"credit","amount":150000,"description":"Salary Credit","category":"income","date":"2026-07-01","balance":312000.00,"status":"success","ref":"TXN20260701009"}
+]
